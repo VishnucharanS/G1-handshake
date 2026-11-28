@@ -1,0 +1,13 @@
+*.wav
+*.log
+*.csv
+*.mp4
+*.whl
+*.tar.gz
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+prize_logs/
+diag/
+old/
